@@ -1,0 +1,11 @@
+A Phase III, randomized, double-blind, placebo-controlled study to evaluate the efficacy and safety of Drug XR-7 in patients with advanced non-small cell lung cancer (NSCLC) who have progressed after prior platinum-based chemotherapy.
+
+This multicenter trial will enroll approximately 450 patients across 60 sites. Patients will be randomized 2:1 to receive either Drug XR-7 200mg orally twice daily or placebo, stratified by ECOG performance status and number of prior lines of therapy.
+
+The primary endpoint is progression-free survival (PFS) as assessed by blinded independent central review (BICR) per RECIST v1.1 criteria. Secondary endpoints include overall survival (OS), objective response rate (ORR), duration of response (DOR), and patient-reported outcomes using the EORTC QLQ-C30.
+
+Treatment will continue for up to 24 months or until disease progression, unacceptable toxicity, or withdrawal of consent.
+
+Inclusion criteria: Adults aged 18 years or older with histologically confirmed NSCLC; measurable disease per RECIST v1.1; ECOG performance status 0-1; adequate organ function; progression after at least one prior platinum-based regimen.
+
+Exclusion criteria: Prior treatment with PD-1/PD-L1 inhibitors; active autoimmune disease requiring systemic treatment; known brain metastases unless treated and stable; significant cardiovascular disease within 6 months.

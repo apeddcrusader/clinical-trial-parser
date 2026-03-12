@@ -1,0 +1,9 @@
+A Phase I dose-escalation study evaluating safety, tolerability, and pharmacokinetics of Antibody MAB-9 in patients with relapsed or refractory B-cell lymphoma.
+
+This first-in-human study will use a 3+3 dose-escalation design with 5 planned dose levels (0.1, 0.3, 1.0, 3.0, and 10.0 mg/kg) administered intravenously every 3 weeks. Approximately 30 subjects will be enrolled across 8 sites. Treatment with MAB-9 versus standard of care will be assessed over 12 weeks.
+
+The primary endpoint is the incidence and severity of dose-limiting toxicities (DLTs) within the first 21-day cycle. Secondary endpoints include maximum tolerated dose (MTD) determination, pharmacokinetic parameters (Cmax, AUC, half-life), preliminary anti-tumor activity per Lugano criteria, and immunogenicity assessment.
+
+Eligible participants are adults 18 years or older with histologically confirmed B-cell non-Hodgkin lymphoma, ECOG 0-2, adequate hematologic function (ANC ≥1500/μL, platelets ≥75,000/μL), at least 2 prior lines of therapy including an anti-CD20 antibody.
+
+Patients are excluded if they have active CNS involvement, prior allogeneic stem cell transplant within 6 months, or uncontrolled infection.

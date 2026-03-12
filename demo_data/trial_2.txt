@@ -1,0 +1,9 @@
+Phase II open-label study of Compound ABC-123 in patients with moderate-to-severe rheumatoid arthritis who have inadequate response to methotrexate.
+
+This is a 52-week study enrolling 120 patients at 15 centers. Patients will receive Compound ABC-123 administered subcutaneously at 150mg every 2 weeks for 24 weeks, followed by an optional 28-week extension period.
+
+The primary outcome measure is the proportion of patients achieving ACR20 response at Week 12. Secondary outcome measures include ACR50 and ACR70 response rates, change from baseline in DAS28-CRP, and radiographic progression assessed by modified Sharp score at Week 24.
+
+Eligible patients must be aged 18-75 years with a diagnosis of rheumatoid arthritis per 2010 ACR/EULAR criteria for at least 6 months. Patients must have active disease defined as at least 6 swollen and 6 tender joints with elevated CRP or ESR despite stable methotrexate therapy for at least 12 weeks.
+
+Excluded are patients with prior biologic DMARD use, active or latent tuberculosis, chronic hepatitis B or C infection, or any malignancy within the past 5 years.
